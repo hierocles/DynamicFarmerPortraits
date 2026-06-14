@@ -1,0 +1,741 @@
+{
+    "Format": "2.4.0",
+
+    "ConfigSchema": {
+        // ── Feature Toggles ──────────────────────────────────────────────────────
+
+        "EnableWeatherPortraits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show different portraits based on the current season and vanilla weather (sun, rain, storm, wind, snow, green rain)."
+        },
+        "EnableWeatherOutfits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Change Fashion Sense outfits based on season and vanilla weather. Requires Fashion Sense and FashionSenseOutfits mods."
+        },
+        "EnableWeatherWonders": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show Weather Wonders-specific portraits and outfits. Has no effect if Weather Wonders is not installed."
+        },
+        "EnableDangerWeather": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show Project Danger Weather-specific portraits and outfits. Has no effect if Project Danger Weather is not installed."
+        },
+        "EnableLocationPortraits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show different portraits based on where you are (farm, mine, desert, island, greenhouse, woods)."
+        },
+        "EnableLocationOutfits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Change Fashion Sense outfits based on your current location. Requires Fashion Sense and FashionSenseOutfits mods."
+        },
+        "EnableFestivalPortraits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show special portraits on festival days."
+        },
+        "EnableFestivalOutfits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Wear special Fashion Sense outfits on festival days. Requires Fashion Sense and FashionSenseOutfits mods."
+        },
+        "EnablePajamaPortraits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show pajama portraits in the early morning and late evening while inside the farmhouse."
+        },
+        "EnablePajamaOutfits": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Wear pajama Fashion Sense outfits in the early morning and late evening while inside the farmhouse."
+        },
+        "EnableStargazing": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Show stargazing portraits and outfits during lunar and night-sky weather events (Weather Wonders or Project Danger Weather required for these events)."
+        },
+        "EnableIndoorVariants": {
+            "AllowValues": "true, false",
+            "Default": "true",
+            "Description": "Use separate portrait files with the _indoors suffix when inside a building. If no indoors file exists, the outdoor portrait is used instead."
+        },
+        "EnableExtendedEmotions": {
+            "AllowValues": "true, false",
+            "Default": "false",
+            "Description": "Enable four extra emotion portrait slots: scared (portrait5), surprised (portrait6), disgust (portrait7), awkward (portrait8). Only useful if your portrait art includes these files."
+        },
+
+        // ── Time Settings ─────────────────────────────────────────────────────────
+
+        "PajamasMorningUntil": {
+            "AllowValues": "6:00, 6:30, 7:00, 7:30, 8:00, 8:30, 9:00, 9:30, 10:00, 10:30, 11:00, 12:00",
+            "Default": "8:00",
+            "Description": "Stop showing pajama portraits and outfits at this time each morning. Format: H:MM."
+        },
+        "PajamasEveningFrom": {
+            "AllowValues": "9:00, 9:30, 10:00, 10:30, 11:00, 11:30, 12:00, 12:30, 1:00, 1:30, 2:00",
+            "Default": "10:00",
+            "Description": "Start showing pajama portraits and outfits at this time each evening. Format: H:MM."
+        },
+        "StargazingFrom": {
+            "AllowValues": "7:00, 7:30, 8:00, 8:30, 9:00, 9:30, 10:00",
+            "Default": "8:30",
+            "Description": "Start showing stargazing portraits and outfits at this time during lunar/night-sky weather events. Format: H:MM."
+        },
+
+        // ── Fashion Sense Outfit Names ────────────────────────────────────────────
+        // Set each value to the exact name of a Fashion Sense outfit you have created.
+        // Leave blank to skip that outfit slot. More specific slots override less specific ones.
+
+        "OutfitDefault": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fallback Fashion Sense outfit used when no other outfit slot applies. Leave blank to use whatever Fashion Sense last applied."
+        },
+        "OutfitSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in spring (on sunny days, overrides OutfitDefault)."
+        },
+        "OutfitSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in summer (on sunny days, overrides OutfitDefault)."
+        },
+        "OutfitFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in fall (on sunny days, overrides OutfitDefault)."
+        },
+        "OutfitWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in winter (on sunny days, overrides OutfitDefault)."
+        },
+        "OutfitRainy": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during rain or thunderstorms (any season, overrides seasonal outfits)."
+        },
+        "OutfitSnowy": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during snow (overrides seasonal outfits)."
+        },
+        "OutfitWindy": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn on windy days (overrides seasonal outfits)."
+        },
+        "OutfitGreenRain": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during green rain (overrides seasonal outfits)."
+        },
+        "OutfitDangerWeather": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during any Project Danger Weather event (overrides vanilla weather outfits)."
+        },
+        "OutfitWeatherWonders": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during any Weather Wonders event (overrides vanilla weather outfits)."
+        },
+        "OutfitFarm": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn while on the farm (barn, coop, slime hutch, cave)."
+        },
+        "OutfitMine": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the mines (floors 1–120)."
+        },
+        "OutfitSkullCave": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the Skull Cavern. Falls back to OutfitMine if blank."
+        },
+        "OutfitSewer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the Sewer."
+        },
+        "OutfitDesert": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the Calico Desert."
+        },
+        "OutfitIsland": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn on Ginger Island."
+        },
+        "OutfitGreenhouse": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the greenhouse."
+        },
+        "OutfitWoods": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the Secret Woods."
+        },
+        "OutfitFestival": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn on any festival day."
+        },
+        "OutfitPajamas": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during pajama hours (see PajamasMorningUntil and PajamasEveningFrom)."
+        },
+        "OutfitStargazing": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn during stargazing events (lunar weather, northern lights, etc.)."
+        },
+        "OutfitIndoors": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn when inside any building (overrides weather and seasonal outfits, but not location or festival outfits)."
+        }
+    },
+
+    "DynamicTokens": [
+        // ── Pajama Morning Time ───────────────────────────────────────────────────
+        { "Name": "PajamaMorningTime", "Value": "0600" },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0630",
+            "When": { "PajamasMorningUntil": "6:30" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0700",
+            "When": { "PajamasMorningUntil": "7:00" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0730",
+            "When": { "PajamasMorningUntil": "7:30" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0800",
+            "When": { "PajamasMorningUntil": "8:00" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0830",
+            "When": { "PajamasMorningUntil": "8:30" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0900",
+            "When": { "PajamasMorningUntil": "9:00" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "0930",
+            "When": { "PajamasMorningUntil": "9:30" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "1000",
+            "When": { "PajamasMorningUntil": "10:00" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "1030",
+            "When": { "PajamasMorningUntil": "10:30" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "1100",
+            "When": { "PajamasMorningUntil": "11:00" }
+        },
+        {
+            "Name": "PajamaMorningTime",
+            "Value": "1200",
+            "When": { "PajamasMorningUntil": "12:00" }
+        },
+
+        // ── Pajama Evening Time ───────────────────────────────────────────────────
+        { "Name": "PajamaEveningTime", "Value": "2100" },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2130",
+            "When": { "PajamasEveningFrom": "9:30" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2200",
+            "When": { "PajamasEveningFrom": "10:00" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2230",
+            "When": { "PajamasEveningFrom": "10:30" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2300",
+            "When": { "PajamasEveningFrom": "11:00" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2330",
+            "When": { "PajamasEveningFrom": "11:30" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2400",
+            "When": { "PajamasEveningFrom": "12:00" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2430",
+            "When": { "PajamasEveningFrom": "12:30" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2500",
+            "When": { "PajamasEveningFrom": "1:00" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2530",
+            "When": { "PajamasEveningFrom": "1:30" }
+        },
+        {
+            "Name": "PajamaEveningTime",
+            "Value": "2600",
+            "When": { "PajamasEveningFrom": "2:00" }
+        },
+
+        // ── Stargazing Start Time ─────────────────────────────────────────────────
+        { "Name": "StarGazingTime", "Value": "1900" },
+        {
+            "Name": "StarGazingTime",
+            "Value": "1930",
+            "When": { "StargazingFrom": "7:30" }
+        },
+        {
+            "Name": "StarGazingTime",
+            "Value": "2000",
+            "When": { "StargazingFrom": "8:00" }
+        },
+        {
+            "Name": "StarGazingTime",
+            "Value": "2030",
+            "When": { "StargazingFrom": "8:30" }
+        },
+        {
+            "Name": "StarGazingTime",
+            "Value": "2100",
+            "When": { "StargazingFrom": "9:00" }
+        },
+        {
+            "Name": "StarGazingTime",
+            "Value": "2130",
+            "When": { "StargazingFrom": "9:30" }
+        },
+        {
+            "Name": "StarGazingTime",
+            "Value": "2200",
+            "When": { "StargazingFrom": "10:00" }
+        },
+
+        // ── Project Danger Weather → folder name ──────────────────────────────────
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "HeavyRain",
+            "When": { "Weather": "kath.weathering_HeavyRain" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Meatball",
+            "When": { "Weather": "kath.weathering_Meatball" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Locust",
+            "When": { "Weather": "kath.weathering_Locust" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Tornado",
+            "When": { "Weather": "kath.weathering_Tornado" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "HeatWave",
+            "When": { "Weather": "kath.weathering_HeatWave" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Wildfire",
+            "When": { "Weather": "kath.weathering_Wildfire" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "DryLightning",
+            "When": { "Weather": "kath.weathering_DryLightning" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Sandstorm",
+            "When": { "Weather": "kath.weathering_Sandstorm" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Hurry",
+            "When": { "Weather": "kath.weathering_Hurry" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "AcidRain",
+            "When": { "Weather": "kath.weathering_AcidRain" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "MudRain",
+            "When": { "Weather": "kath.weathering_MudRain" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Smog",
+            "When": { "Weather": "kath.weathering_Smog" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Hail",
+            "When": { "Weather": "kath.weathering_Hail" }
+        },
+        {
+            "Name": "DangerWeatherFolder",
+            "Value": "Blizzard",
+            "When": { "Weather": "kath.weathering_Blizzard" }
+        },
+
+        // ── Weather Wonders → folder name ────────────────────────────────────────
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "Drizzle",
+            "When": { "Weather": "Kana.WeatherWonders_Drizzle" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "Deluge",
+            "When": { "Weather": "Kana.WeatherWonders_Deluge" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "DryLightning",
+            "When": { "Weather": "Kana.WeatherWonders_DryLightning" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "Hailstorm",
+            "When": { "Weather": "Kana.WeatherWonders_Hailstorm" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "RainSnowMix",
+            "When": { "Weather": "Kana.WeatherWonders_RainSnowMix" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "Heatwave",
+            "When": { "Weather": "Kana.WeatherWonders_Heatwave" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "MuddyRain",
+            "When": { "Weather": "Kana.WeatherWonders_MuddyRain" }
+        },
+        {
+            "Name": "WeatherWondersFolder",
+            "Value": "Blizzard",
+            "When": { "Weather": "Kana.WeatherWonders_Blizzard" }
+        },
+
+        // ── Stargazing weather ID list ────────────────────────────────────────────
+        // Used in portrait/outfit When conditions: "Weather": "{{StargazingWeathers}}"
+        {
+            "Name": "StargazingWeathers",
+            "Value": "Kana.WeatherWonders_BloodMoon, Kana.WeatherWonders_BlueMoon, Kana.WeatherWonders_HarvestMoon, kath.weathering_StarFalling, kath.weathering_NorthernLights, kath.weathering_Darkness"
+        }
+    ],
+
+    "Changes": [
+        // ── Portraits: Base season + vanilla weather (with fallback chain) ─────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_base.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "EnableWeatherPortraits": "true" }
+        },
+
+        // ── Portraits: Weather Wonders ────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_weatherwonders.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableWeatherPortraits": "true",
+                "EnableWeatherWonders": "true",
+                "HasMod:Kana.WeatherWonders": "true"
+            }
+        },
+
+        // ── Portraits: Project Danger Weather ─────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_dangerwx.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableWeatherPortraits": "true",
+                "EnableDangerWeather": "true",
+                "HasMod:kath.weathering": "true"
+            }
+        },
+
+        // ── Portraits: Location-based ─────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_location.json",
+            "Update": "OnLocationChange",
+            "When": { "EnableLocationPortraits": "true" }
+        },
+
+        // ── Portraits: Festivals ──────────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_festival.json",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableFestivalPortraits": "true",
+                "HasValue:{{DayEvent}}": "true"
+            }
+        },
+
+        // ── Portraits: Stargazing (inline — time + special weather check) ─────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_happy.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_sad.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_angry.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_blush.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_scared.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_surprised.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_disgust.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Stargazing/portrait_awkward.png",
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Portraits: Pajamas (highest portrait priority — runs last) ────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/portraits_pajamas.json",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": { "EnablePajamaPortraits": "true" }
+        },
+
+        // ── Outfits: Base season + vanilla weather ────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_base.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableWeatherOutfits": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true"
+            }
+        },
+
+        // ── Outfits: Weather Wonders ──────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_weatherwonders.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableWeatherOutfits": "true",
+                "EnableWeatherWonders": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true",
+                "HasMod:Kana.WeatherWonders": "true"
+            }
+        },
+
+        // ── Outfits: Project Danger Weather ──────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_dangerwx.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableWeatherOutfits": "true",
+                "EnableDangerWeather": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true",
+                "HasMod:kath.weathering": "true"
+            }
+        },
+
+        // ── Outfits: Location-based ───────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_location.json",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableLocationOutfits": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true"
+            }
+        },
+
+        // ── Outfits: Festivals ────────────────────────────────────────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_festival.json",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableFestivalOutfits": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true",
+                "HasValue:{{DayEvent}}": "true"
+            }
+        },
+
+        // ── Outfits: Stargazing ───────────────────────────────────────────────────
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitStargazing}}" }
+            },
+            "Update": "OnTimeChange",
+            "When": {
+                "EnableStargazing": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true",
+                "HasValue:{{OutfitStargazing}}": "true",
+                "Time": "{{Range: {{StarGazingTime}}, 2600}}",
+                "Weather": "{{StargazingWeathers}}"
+            }
+        },
+
+        // ── Outfits: Pajamas (highest outfit priority — runs last) ────────────────
+        {
+            "Action": "Include",
+            "FromFile": "assets/setup/outfits_pajamas.json",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnablePajamaOutfits": "true",
+                "HasMod:nihilistzsche.FashionSenseOutfits": "true"
+            }
+        }
+    ]
+}

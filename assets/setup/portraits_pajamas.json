@@ -1,0 +1,218 @@
+{
+    "Changes": [
+        // Pajama portrait overrides. Highest portrait priority — applied last.
+        // Only active when inside the farmhouse (Farmhouse or IslandFarmHouse).
+        // Morning window: 6:00 AM until PajamasMorningUntil.
+        // Evening window: PajamasEveningFrom until 2:00 AM (2600).
+
+        // Morning pajamas
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Evening pajamas
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Pajamas/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

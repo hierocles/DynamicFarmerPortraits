@@ -1,0 +1,18 @@
+{
+    "Changes": [
+        // Weather Wonders outfit override. Applies OutfitWeatherWonders during any WW event.
+        // {{WeatherWondersFolder}} is only non-empty when a WW weather is active.
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitWeatherWonders}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasValue:{{OutfitWeatherWonders}}": "true"
+            }
+        }
+    ]
+}

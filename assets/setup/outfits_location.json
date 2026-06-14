@@ -1,0 +1,91 @@
+{
+    "Changes": [
+        // Location-based outfit overrides. Applied on location change; later entries win.
+        // Priority (lowest to highest): Farm → Mine → SkullCave → Greenhouse → Woods → Desert → Island → Sewer
+
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarm}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarm}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMine}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMine}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitSkullCave}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasValue:{{OutfitSkullCave}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitGreenhouse}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasValue:{{OutfitGreenhouse}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitWoods}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Woods",
+                "HasValue:{{OutfitWoods}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesert}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesert}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIsland}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIsland}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSewer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Sewer",
+                "HasValue:{{OutfitSewer}}": "true"
+            }
+        }
+    ]
+}

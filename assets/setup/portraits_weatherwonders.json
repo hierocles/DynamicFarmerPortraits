@@ -1,0 +1,217 @@
+{
+    "Changes": [
+        // Weather Wonders portrait overrides.
+        // Folder structure: assets/[PlayerName]/WeatherWonders/[Season]/[WeatherID]/portrait*.png
+        // WeatherID options: Drizzle, Deluge, DryLightning, Hailstorm, RainSnowMix, Heatwave, MuddyRain, Blizzard
+        // {{WeatherWondersFolder}} is only non-empty when a WW weather event is active.
+
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Indoors variants
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_happy_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_sad_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_angry_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_blush_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_scared_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_surprised_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_disgust_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/WeatherWonders/{{Season}}/{{WeatherWondersFolder}}/portrait_awkward_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{WeatherWondersFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

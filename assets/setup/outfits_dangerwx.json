@@ -1,0 +1,18 @@
+{
+    "Changes": [
+        // Project Danger Weather outfit override. Applies OutfitDangerWeather during any PDW event.
+        // {{DangerWeatherFolder}} is only non-empty when a PDW weather is active.
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitDangerWeather}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasValue:{{OutfitDangerWeather}}": "true"
+            }
+        }
+    ]
+}

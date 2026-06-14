@@ -1,0 +1,22 @@
+{
+    "Name": "Dynamic Farmer Portraits",
+    "Author": "hierocles",
+    "Version": "0.0.1-alpha",
+    "Description": "Dynamic farmer portraits and Fashion Sense outfits based on weather, season, location, and festivals.",
+    "UniqueID": "hierocles.DynamicFarmerPortraits",
+    "MinimumApiVersion": "4.1.7",
+    "UpdateKeys": [],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher",
+        "MinimumVersion": "2.4.4"
+    },
+    "Dependencies": [
+        { "UniqueID": "aedenthorn.FarmerPortraits", "IsRequired": true },
+        {
+            "UniqueID": "nihilistzsche.FashionSenseOutfits",
+            "IsRequired": false
+        },
+        { "UniqueID": "Kana.WeatherWonders", "IsRequired": false },
+        { "UniqueID": "kath.weathering", "IsRequired": false }
+    ]
+}

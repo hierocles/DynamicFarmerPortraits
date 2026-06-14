@@ -1,0 +1,117 @@
+{
+    "Changes": [
+        // Fashion Sense outfit changes for base season and vanilla weather.
+        // Each patch only fires if the user has set an outfit name for that slot.
+        // Later patches override earlier ones, so more specific slots win.
+
+        // ── Default fallback ──────────────────────────────────────────────────────
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitDefault}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "HasValue:{{OutfitDefault}}": "true" }
+        },
+
+        // ── Indoor override ───────────────────────────────────────────────────────
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitIndoors}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{OutfitIndoors}}": "true"
+            }
+        },
+
+        // ── Seasonal outfits ──────────────────────────────────────────────────────
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Season": "Spring",
+                "Weather": "Sun",
+                "HasValue:{{OutfitSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Season": "Summer",
+                "Weather": "Sun",
+                "HasValue:{{OutfitSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Season": "Fall",
+                "Weather": "Sun",
+                "HasValue:{{OutfitFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Season": "Winter",
+                "Weather": "Sun",
+                "HasValue:{{OutfitWinter}}": "true"
+            }
+        },
+
+        // ── Weather outfits (override seasonal) ───────────────────────────────────
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitRainy}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Weather": "Rain, Storm",
+                "HasValue:{{OutfitRainy}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSnowy}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "Weather": "Snow", "HasValue:{{OutfitSnowy}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitWindy}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "Weather": "Wind", "HasValue:{{OutfitWindy}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitGreenRain}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "Weather": "GreenRain",
+                "HasValue:{{OutfitGreenRain}}": "true"
+            }
+        }
+    ]
+}

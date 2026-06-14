@@ -1,0 +1,554 @@
+{
+    "Changes": [
+        // ── Fallback chain: Root → Season → Season+Weather (last patch wins) ──────
+        // Tier 1: Root portrait — applies when no more specific portrait exists.
+
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Tier 1 indoors
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/portrait_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/portrait_happy_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/portrait_sad_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/portrait_angry_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/portrait_blush_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/portrait_scared_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/portrait_surprised_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/portrait_disgust_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/portrait_awkward_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Tier 2: Seasonal ──────────────────────────────────────────────────────
+
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Tier 2 indoors
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_happy_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_sad_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_angry_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_blush_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_scared_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_surprised_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_disgust_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/portrait_awkward_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Tier 3: Season + Weather (most specific, overrides tiers 1 & 2) ───────
+        // {{Weather}} returns: Sun, Rain, Storm, Wind, Snow, GreenRain
+
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Tier 3 indoors
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_happy_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_sad_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_angry_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_blush_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_scared_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_surprised_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_disgust_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/{{Season}}/{{Weather}}/portrait_awkward_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

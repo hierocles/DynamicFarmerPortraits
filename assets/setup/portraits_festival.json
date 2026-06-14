@@ -1,0 +1,167 @@
+{
+    "Changes": [
+        // Festival portrait overrides. Applied when DayEvent is set (i.e., it's a festival day).
+        // Two tiers: generic Festival folder (tier 1), then per-festival folder (tier 2).
+        //
+        // Tier 1: assets/[PlayerName]/Festival/portrait*.png  — one portrait for all festivals
+        // Tier 2: assets/[PlayerName]/Festival/[DayEvent]/portrait*.png — per-festival portrait
+        //
+        // Known DayEvent values:
+        //   egg_festival, flower_dance, luau, jellies, fall_festival, spirit_eve,
+        //   ice_festival, winter_star, DesertFestival, Trout Derby, Night Market
+
+        // Tier 1: Generic festival
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Festival/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Tier 2: Per-festival (overrides generic)
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": { "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Festival/{{DayEvent}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

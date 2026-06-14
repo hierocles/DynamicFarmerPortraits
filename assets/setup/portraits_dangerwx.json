@@ -1,0 +1,220 @@
+{
+    "Changes": [
+        // Project Danger Weather portrait overrides.
+        // Folder structure: assets/[PlayerName]/DangerWeather/[WeatherID]/portrait*.png
+        // WeatherID options: HeavyRain, Meatball, Locust, Tornado, HeatWave, Wildfire,
+        //   DryLightning, Sandstorm, Hurry, AcidRain, MudRain, Smog, Hail, Blizzard
+        // {{DangerWeatherFolder}} is only non-empty when a PDW event is active.
+        // Note: PDW stargazing events (StarFalling, NorthernLights, Darkness) use the
+        //   Stargazing folder defined in content.json, not this file.
+
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_happy.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_sad.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_angry.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_blush.png",
+            "Update": "OnDayStart",
+            "When": {
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_scared.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_surprised.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_disgust.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_awkward.png",
+            "Update": "OnDayStart",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // Indoors variants
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_happy_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_sad_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_angry_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_blush_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_scared_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_surprised_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_disgust_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/DangerWeather/{{DangerWeatherFolder}}/portrait_awkward_indoors.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "EnableExtendedEmotions": "true",
+                "IsOutdoors": "false",
+                "HasValue:{{DangerWeatherFolder}}": "true",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

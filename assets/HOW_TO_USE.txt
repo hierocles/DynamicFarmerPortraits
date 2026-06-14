@@ -1,0 +1,166 @@
+==============================================================================
+  Dynamic Farmer Portraits — Portrait Asset Guide
+==============================================================================
+
+QUICK START
+-----------
+1. Create a folder inside "assets/" named after your farmer's exact in-game
+   name (case-sensitive). Example: assets/Emily/
+
+2. Drop portrait PNG files into that folder using the names below.
+
+3. You only need to provide the portraits you want. Missing files are silently
+   skipped — the mod won't error if a file is absent.
+
+4. Portraits must be 64x64 pixels, PNG format.
+
+
+PORTRAIT FILE NAMES (emotions)
+-------------------------------
+  portrait.png            — Neutral / default
+  portrait_happy.png      — Happy (shown when talking to friendly NPCs)
+  portrait_sad.png        — Sad
+  portrait_angry.png      — Angry
+  portrait_blush.png      — Blush / romantic
+  portrait_scared.png     — Scared   ← requires EnableExtendedEmotions: true in config
+  portrait_surprised.png  — Surprised ← requires EnableExtendedEmotions: true
+  portrait_disgust.png    — Disgust   ← requires EnableExtendedEmotions: true
+  portrait_awkward.png    — Awkward   ← requires EnableExtendedEmotions: true
+
+For indoor variants, add "_indoors" before ".png":
+  portrait_indoors.png, portrait_happy_indoors.png, etc.
+(Requires EnableIndoorVariants: true in config)
+
+
+FOLDER STRUCTURE AND PRIORITY
+------------------------------
+Portraits are loaded from most-generic to most-specific. The most specific
+file that exists wins. You can start with just one portrait and add more
+detail over time.
+
+Priority (lowest → highest):
+
+  1. ROOT — applies everywhere as a fallback
+     assets/[YourName]/portrait.png
+
+  2. SEASONAL — applies in that season (sunny days)
+     assets/[YourName]/Spring/portrait.png
+     assets/[YourName]/Summer/portrait.png
+     assets/[YourName]/Fall/portrait.png
+     assets/[YourName]/Winter/portrait.png
+
+  3. SEASON + WEATHER — most specific base-game weather
+     Only valid combinations are listed (others can never occur in-game):
+
+     Spring:  Sun, Rain, Storm, Wind
+     Summer:  Sun, Rain, Storm, GreenRain
+     Fall:    Sun, Rain, Storm, Wind
+     Winter:  Sun, Rain, Snow
+
+     Example paths:
+       assets/[YourName]/Spring/Wind/portrait.png
+       assets/[YourName]/Summer/GreenRain/portrait.png
+       assets/[YourName]/Winter/Snow/portrait.png
+
+  4. WEATHER WONDERS — overrides season+weather when WW event is active
+     assets/[YourName]/WeatherWonders/[Season]/[WeatherID]/portrait.png
+
+     Only valid season+weather combinations (others never occur in-game):
+
+     WeatherID     Spring  Summer  Fall    Winter
+     ──────────────────────────────────────────────
+     Drizzle         ✓       ✓       ✓       —
+     Deluge          ✓       ✓       ✓       —
+     DryLightning    ✓       ✓       ✓       ✓
+     Hailstorm       —       ✓       ✓       —
+     RainSnowMix     ✓*      —       ✓*      ✓
+     Heatwave        ✓*      ✓       —       —
+     MuddyRain       ✓       ✓       —       —
+     Blizzard        —       —       —       ✓
+
+     * RainSnowMix in Spring (days 1–3) and Fall (days 24–28) only
+     * Heatwave in Spring only after day 14
+
+     Lunar events (BloodMoon, BlueMoon, HarvestMoon) are handled via the
+     Stargazing feature — they use the Stargazing/ folder, not WeatherWonders/.
+
+  5. PROJECT DANGER WEATHER — overrides WW and vanilla weather
+     assets/[YourName]/DangerWeather/[WeatherID]/portrait.png
+
+     PDW weather IDs do not have season subfolders. Each WeatherID
+     only occurs in specific seasons (listed for reference only —
+     folders are flat regardless):
+
+     Spring:  HeavyRain, Meatball, Locust, Tornado
+     Summer:  Tornado, HeatWave, Wildfire, DryLightning, Sandstorm*
+     Fall:    AcidRain, MudRain, Smog, Hurry**
+     Winter:  Hail, Blizzard, NorthernLights
+     Any:     StarFalling (days 25–26 of any season)
+     Spring+Fall+Winter: Darkness (not Summer)
+
+     * Sandstorm is Desert-context only
+     ** Hurry is Island-context only
+
+  6. LOCATION — overrides weather when in a specific place
+     Generic (any season):
+       assets/[YourName]/Farm/portrait.png        (farm, coop, barn, cave)
+       assets/[YourName]/Mine/portrait.png        (mines, floors 1–120)
+       assets/[YourName]/SkullCave/portrait.png   (skull cavern; falls back to Mine/; no seasonal tier; only useful for Mr. Qi event)
+       assets/[YourName]/Greenhouse/portrait.png
+       assets/[YourName]/Woods/portrait.png       (secret woods)
+       assets/[YourName]/Desert/portrait.png      (calico desert)
+       assets/[YourName]/Island/portrait.png      (ginger island)
+       assets/[YourName]/Sewer/portrait.png       (sewer; no seasonal tier)
+     Seasonal (overrides generic; Farm/Mine/Greenhouse/Woods/Desert/Island only):
+       assets/[YourName]/Farm/Spring/portrait.png
+       assets/[YourName]/Mine/Winter/portrait.png
+       ... (Spring/Summer/Fall/Winter subfolder for each location listed above)
+
+  7. FESTIVAL — overrides everything on festival days
+     assets/[YourName]/Festival/portrait.png               (all festivals)
+     assets/[YourName]/Festival/egg_festival/portrait.png  (Egg Festival only)
+     assets/[YourName]/Festival/flower_dance/portrait.png
+     assets/[YourName]/Festival/luau/portrait.png
+     assets/[YourName]/Festival/jellies/portrait.png       (Moonlight Jellies)
+     assets/[YourName]/Festival/fall_festival/portrait.png (Stardew Valley Fair)
+     assets/[YourName]/Festival/spirit_eve/portrait.png
+     assets/[YourName]/Festival/ice_festival/portrait.png  (Festival of Ice)
+     assets/[YourName]/Festival/winter_star/portrait.png
+     assets/[YourName]/Festival/DesertFestival/portrait.png
+
+  8. STARGAZING — overrides during lunar/night events (after StargazingFrom time)
+     assets/[YourName]/Stargazing/portrait.png
+
+  9. PAJAMAS — highest priority, only in farmhouse during pajama hours
+     assets/[YourName]/Pajamas/portrait.png
+
+
+MINIMAL EXAMPLE
+---------------
+For a simple setup with seasonal portraits only, create four files:
+
+  assets/Emily/Spring/portrait.png
+  assets/Emily/Summer/portrait.png
+  assets/Emily/Fall/portrait.png
+  assets/Emily/Winter/portrait.png
+
+That's it. All other features are optional and will silently do nothing
+unless you add the corresponding portrait files.
+
+
+FASHION SENSE OUTFITS
+----------------------
+Outfit changes are configured in config.json (not via portrait files).
+Set each "Outfit*" config value to the exact name of a Fashion Sense outfit
+you have created and saved in-game. Leave blank to skip that slot.
+
+Requires: Fashion Sense + FashionSenseOutfits mods.
+
+
+CONFIG.JSON
+-----------
+After launching the game once, a config.json will appear next to content.json.
+You can edit it directly or use the Generic Mod Config Menu in-game.
+All options are documented in that file.
+
+==============================================================================

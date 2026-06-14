@@ -1,0 +1,1306 @@
+{
+    "Changes": [
+        // Location-based portrait overrides. Applied on location change; later entries win.
+        // Two tiers per location: generic (Farm/portrait.png) then seasonal (Farm/Spring/portrait.png).
+        // Priority (lowest to highest): Farm → Mine → Greenhouse → Woods → Desert → Island
+
+        // ── Farm (generic) ────────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Farm/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Farm (seasonal) ───────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Farm/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Mine (generic) ────────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Mine/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Mine (seasonal) ───────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Mine/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Mine, UndergroundMine",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Skull Cavern (generic) ────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/SkullCave/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "SkullCave",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Greenhouse (generic) ──────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Greenhouse (seasonal) ─────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Greenhouse/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Greenhouse",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Secret Woods (generic) ────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Woods/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Secret Woods (seasonal) ───────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Woods", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Woods/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Woods",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Desert (generic) ──────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Desert/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Desert (seasonal) ─────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Desert/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Island (generic) ──────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Island/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Sewer (generic) ──────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Sewer", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Sewer", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Sewer", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Sewer", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": { "LocationName": "Sewer", "HasFile:{{FromFile}}": "true" }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Sewer",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Sewer",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Sewer",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Sewer/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationName": "Sewer",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+
+        // ── Island (seasonal) ─────────────────────────────────────────────────────
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait1",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_happy.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait2",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_sad.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait3",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_angry.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait4",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_blush.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait5",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_scared.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait6",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_surprised.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait7",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_disgust.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "aedenthorn.FarmerPortraits/portrait8",
+            "FromFile": "assets/{{PlayerName}}/Island/{{Season}}/portrait_awkward.png",
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableExtendedEmotions": "true",
+                "LocationContext": "Island",
+                "HasFile:{{FromFile}}": "true"
+            }
+        }
+    ]
+}

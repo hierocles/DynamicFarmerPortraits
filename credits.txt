@@ -1,0 +1,13 @@
+CREDITS
+=======
+
+Dynamic Farmer Portraits was inspired by and built with reference to:
+
+  Farmer 2.0 ESWF NPC Reaction Overhaul by Salty
+  https://www.nexusmods.com/stardewvalley/mods/21226
+  The original mod combining seasonal, weather, location, and emotion-based
+  farmer portraits and outfits. This mod would not exist without it.
+
+  Farmer Portraits by aedenthorn
+  The mod that makes farmer portraits possible in the first place, and whose
+  API targets (aedenthorn.FarmerPortraits/portrait*) this mod patches.

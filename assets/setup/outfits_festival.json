@@ -1,0 +1,14 @@
+{
+    "Changes": [
+        // Festival outfit override. Applies OutfitFestival on any festival day.
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitFestival}}" }
+            },
+            "Update": "OnDayStart",
+            "When": { "HasValue:{{OutfitFestival}}": "true" }
+        }
+    ]
+}

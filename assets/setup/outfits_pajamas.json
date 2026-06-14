@@ -1,0 +1,35 @@
+{
+    "Changes": [
+        // Pajama outfit — highest priority, applied last. Only fires inside the farmhouse.
+
+        // Morning pajamas
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitPajamas}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: 0600, {{PajamaMorningTime}}}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasValue:{{OutfitPajamas}}": "true"
+            }
+        },
+
+        // Evening pajamas
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": {
+                "RequestedOutfit": { "OutfitID": "{{OutfitPajamas}}" }
+            },
+            "Update": "OnDayStart, OnLocationChange, OnTimeChange",
+            "When": {
+                "Time": "{{Range: {{PajamaEveningTime}}, 2600}}",
+                "LocationName": "Farmhouse, IslandFarmHouse",
+                "HasValue:{{OutfitPajamas}}": "true"
+            }
+        }
+    ]
+}

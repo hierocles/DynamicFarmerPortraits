@@ -1,14 +1,76 @@
 {
     "Changes": [
-        // Festival outfit override. Applies OutfitFestival on any festival day.
+        // Festival outfit overrides. Generic fires on any festival; per-festival overrides generic.
+
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
-            "Fields": {
-                "RequestedOutfit": { "OutfitID": "{{OutfitFestival}}" }
-            },
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFestival}}" } },
             "Update": "OnDayStart",
             "When": { "HasValue:{{OutfitFestival}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitEggFestival}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "egg_festival", "HasValue:{{OutfitEggFestival}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFlowerDance}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "flower_dance", "HasValue:{{OutfitFlowerDance}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitLuau}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "luau", "HasValue:{{OutfitLuau}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitJellies}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "jellies", "HasValue:{{OutfitJellies}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFallFestival}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "fall_festival", "HasValue:{{OutfitFallFestival}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSpiritEve}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "spirit_eve", "HasValue:{{OutfitSpiritEve}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIceFestival}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "ice_festival", "HasValue:{{OutfitIceFestival}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitWinterStar}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "winter_star", "HasValue:{{OutfitWinterStar}}": "true" }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertFestival}}" } },
+            "Update": "OnDayStart",
+            "When": { "DayEvent": "DesertFestival", "HasValue:{{OutfitDesertFestival}}": "true" }
         }
     ]
 }

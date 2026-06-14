@@ -15,18 +15,64 @@
             "When": { "HasValue:{{OutfitDefault}}": "true" }
         },
 
-        // ── Indoor override ───────────────────────────────────────────────────────
+        // ── Indoor override (generic, then seasonal) ──────────────────────────────
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
-            "Fields": {
-                "RequestedOutfit": { "OutfitID": "{{OutfitIndoors}}" }
-            },
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIndoors}}" } },
             "Update": "OnDayStart, OnLocationChange",
             "When": {
                 "EnableIndoorVariants": "true",
                 "IsOutdoors": "false",
                 "HasValue:{{OutfitIndoors}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIndoorsSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Spring",
+                "HasValue:{{OutfitIndoorsSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIndoorsSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Summer",
+                "HasValue:{{OutfitIndoorsSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIndoorsFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Fall",
+                "HasValue:{{OutfitIndoorsFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIndoorsWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Winter",
+                "HasValue:{{OutfitIndoorsWinter}}": "true"
             }
         },
 

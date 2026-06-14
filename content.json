@@ -150,12 +150,22 @@
         "OutfitFarm": {
             "AllowBlank": true,
             "Default": "",
-            "Description": "Fashion Sense outfit worn while on the farm (barn, coop, slime hutch, cave)."
+            "Description": "Fashion Sense outfit worn while on the farm (outdoor fields and farm buildings)."
+        },
+        "OutfitFarmIndoors": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside farm buildings (coop, barn, slime hutch, farm cave). Overrides OutfitFarm when EnableIndoorVariants is on."
         },
         "OutfitMine": {
             "AllowBlank": true,
             "Default": "",
             "Description": "Fashion Sense outfit worn in the mines (floors 1–120)."
+        },
+        "OutfitMineIndoors": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the underground mine shafts (IsOutdoors: false). Overrides OutfitMine when EnableIndoorVariants is on."
         },
         "OutfitSkullCave": {
             "AllowBlank": true,
@@ -170,12 +180,22 @@
         "OutfitDesert": {
             "AllowBlank": true,
             "Default": "",
-            "Description": "Fashion Sense outfit worn in the Calico Desert."
+            "Description": "Fashion Sense outfit worn in the Calico Desert (outdoor area)."
+        },
+        "OutfitDesertIndoors": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside desert buildings (Sandy's shop, Casino). Overrides OutfitDesert when EnableIndoorVariants is on."
         },
         "OutfitIsland": {
             "AllowBlank": true,
             "Default": "",
-            "Description": "Fashion Sense outfit worn on Ginger Island."
+            "Description": "Fashion Sense outfit worn on Ginger Island (outdoor areas)."
+        },
+        "OutfitIslandIndoors": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside island buildings. Overrides OutfitIsland when EnableIndoorVariants is on."
         },
         "OutfitGreenhouse": {
             "AllowBlank": true,
@@ -190,7 +210,52 @@
         "OutfitFestival": {
             "AllowBlank": true,
             "Default": "",
-            "Description": "Fashion Sense outfit worn on any festival day."
+            "Description": "Fashion Sense outfit worn on any festival day (fallback for festivals without a specific slot below)."
+        },
+        "OutfitEggFestival": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Egg Festival. Overrides OutfitFestival."
+        },
+        "OutfitFlowerDance": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Flower Dance. Overrides OutfitFestival."
+        },
+        "OutfitLuau": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Luau. Overrides OutfitFestival."
+        },
+        "OutfitJellies": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Moonlight Jellies. Overrides OutfitFestival."
+        },
+        "OutfitFallFestival": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Stardew Valley Fair. Overrides OutfitFestival."
+        },
+        "OutfitSpiritEve": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for Spirit's Eve. Overrides OutfitFestival."
+        },
+        "OutfitIceFestival": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Festival of Ice. Overrides OutfitFestival."
+        },
+        "OutfitWinterStar": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Festival of the Winter Star. Overrides OutfitFestival."
+        },
+        "OutfitDesertFestival": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit for the Desert Festival. Overrides OutfitFestival."
         },
         "OutfitPajamas": {
             "AllowBlank": true,
@@ -205,7 +270,107 @@
         "OutfitIndoors": {
             "AllowBlank": true,
             "Default": "",
-            "Description": "Fashion Sense outfit worn when inside any building (overrides weather and seasonal outfits, but not location or festival outfits)."
+            "Description": "Fashion Sense outfit worn when inside any building, all seasons (fallback for seasons without a specific IndoorsSeason slot)."
+        },
+        "OutfitIndoorsSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn indoors in Spring. Overrides OutfitIndoors."
+        },
+        "OutfitIndoorsSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn indoors in Summer. Overrides OutfitIndoors."
+        },
+        "OutfitIndoorsFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn indoors in Fall. Overrides OutfitIndoors."
+        },
+        "OutfitIndoorsWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn indoors in Winter. Overrides OutfitIndoors."
+        },
+        "OutfitFarmIndoorsSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside farm buildings in Spring. Overrides OutfitFarmIndoors."
+        },
+        "OutfitFarmIndoorsSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside farm buildings in Summer. Overrides OutfitFarmIndoors."
+        },
+        "OutfitFarmIndoorsFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside farm buildings in Fall. Overrides OutfitFarmIndoors."
+        },
+        "OutfitFarmIndoorsWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside farm buildings in Winter. Overrides OutfitFarmIndoors."
+        },
+        "OutfitMineIndoorsSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the underground mine in Spring. Overrides OutfitMineIndoors."
+        },
+        "OutfitMineIndoorsSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the underground mine in Summer. Overrides OutfitMineIndoors."
+        },
+        "OutfitMineIndoorsFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the underground mine in Fall. Overrides OutfitMineIndoors."
+        },
+        "OutfitMineIndoorsWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn in the underground mine in Winter. Overrides OutfitMineIndoors."
+        },
+        "OutfitDesertIndoorsSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside desert buildings in Spring. Overrides OutfitDesertIndoors."
+        },
+        "OutfitDesertIndoorsSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside desert buildings in Summer. Overrides OutfitDesertIndoors."
+        },
+        "OutfitDesertIndoorsFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside desert buildings in Fall. Overrides OutfitDesertIndoors."
+        },
+        "OutfitDesertIndoorsWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside desert buildings in Winter. Overrides OutfitDesertIndoors."
+        },
+        "OutfitIslandIndoorsSpring": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside island buildings in Spring. Overrides OutfitIslandIndoors."
+        },
+        "OutfitIslandIndoorsSummer": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside island buildings in Summer. Overrides OutfitIslandIndoors."
+        },
+        "OutfitIslandIndoorsFall": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside island buildings in Fall. Overrides OutfitIslandIndoors."
+        },
+        "OutfitIslandIndoorsWinter": {
+            "AllowBlank": true,
+            "Default": "",
+            "Description": "Fashion Sense outfit worn inside island buildings in Winter. Overrides OutfitIslandIndoors."
         }
     },
 

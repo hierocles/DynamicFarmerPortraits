@@ -1,7 +1,8 @@
 {
     "Changes": [
         // Location-based outfit overrides. Applied on location change; later entries win.
-        // Priority (lowest to highest): Farm → Mine → SkullCave → Greenhouse → Woods → Desert → Island → Sewer
+        // Each location has a generic slot; Farm/Mine/Desert/Island also have seasonal indoors slots.
+        // Priority (lowest to highest): Farm → FarmIndoors → FarmIndoorsSeason → Mine → ...
 
         {
             "Action": "EditData",
@@ -16,6 +17,71 @@
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarmIndoors}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarmIndoors}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarmIndoorsSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Spring",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarmIndoorsSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarmIndoorsSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Summer",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarmIndoorsSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarmIndoorsFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Fall",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarmIndoorsFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitFarmIndoorsWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Winter",
+                "LocationName": "Farm, Farmcave, Coop, Barn, SlimeHutch",
+                "HasValue:{{OutfitFarmIndoorsWinter}}": "true"
+            }
+        },
+
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
             "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMine}}" } },
             "Update": "OnDayStart, OnLocationChange",
             "When": {
@@ -26,9 +92,72 @@
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
-            "Fields": {
-                "RequestedOutfit": { "OutfitID": "{{OutfitSkullCave}}" }
-            },
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMineIndoors}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMineIndoors}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMineIndoorsSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Spring",
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMineIndoorsSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMineIndoorsSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Summer",
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMineIndoorsSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMineIndoorsFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Fall",
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMineIndoorsFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitMineIndoorsWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Winter",
+                "LocationName": "Mine, UndergroundMine",
+                "HasValue:{{OutfitMineIndoorsWinter}}": "true"
+            }
+        },
+
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitSkullCave}}" } },
             "Update": "OnDayStart, OnLocationChange",
             "When": {
                 "LocationName": "SkullCave",
@@ -38,9 +167,7 @@
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
-            "Fields": {
-                "RequestedOutfit": { "OutfitID": "{{OutfitGreenhouse}}" }
-            },
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitGreenhouse}}" } },
             "Update": "OnDayStart, OnLocationChange",
             "When": {
                 "LocationName": "Greenhouse",
@@ -57,6 +184,7 @@
                 "HasValue:{{OutfitWoods}}": "true"
             }
         },
+
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
@@ -70,6 +198,71 @@
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertIndoors}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesertIndoors}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertIndoorsSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Spring",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesertIndoorsSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertIndoorsSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Summer",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesertIndoorsSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertIndoorsFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Fall",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesertIndoorsFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitDesertIndoorsWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Winter",
+                "LocationName": "Desert, SandyHouse, Club",
+                "HasValue:{{OutfitDesertIndoorsWinter}}": "true"
+            }
+        },
+
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
             "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIsland}}" } },
             "Update": "OnDayStart, OnLocationChange",
             "When": {
@@ -77,6 +270,71 @@
                 "HasValue:{{OutfitIsland}}": "true"
             }
         },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIslandIndoors}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIslandIndoors}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIslandIndoorsSpring}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Spring",
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIslandIndoorsSpring}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIslandIndoorsSummer}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Summer",
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIslandIndoorsSummer}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIslandIndoorsFall}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Fall",
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIslandIndoorsFall}}": "true"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
+            "Fields": { "RequestedOutfit": { "OutfitID": "{{OutfitIslandIndoorsWinter}}" } },
+            "Update": "OnDayStart, OnLocationChange",
+            "When": {
+                "EnableIndoorVariants": "true",
+                "IsOutdoors": "false",
+                "Season": "Winter",
+                "LocationContext": "Island",
+                "HasValue:{{OutfitIslandIndoorsWinter}}": "true"
+            }
+        },
+
         {
             "Action": "EditData",
             "Target": "nihilistzsche.FashionSenseOutfits/Outfits",
